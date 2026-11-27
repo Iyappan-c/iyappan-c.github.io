@@ -3,1042 +3,466 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>IYAPPAN C | Senior Software Engineer | .NET & Full-Stack Developer</title>
-    <meta name="description" content="Senior Software Engineer with 4+ years building scalable ASP.NET Core and Angular systems, full-stack applications, and automation solutions for banking and enterprise clients.">
+
+    <title>IYAPPAN C | Senior Software Engineer | .NET & Angular Full-Stack Developer</title>
+    <meta name="description" content="Senior Software Engineer with 4+ years building enterprise applications with .NET Core, Angular, SQL Server and AWS for banking and financial services clients.">
     <meta name="keywords" content="Senior Software Engineer, .NET Core, Angular, Full-Stack, C#, SQL Server, REST APIs, AWS, Azure DevOps, Chennai">
     <meta name="author" content="IYAPPAN C">
     <meta property="og:title" content="IYAPPAN C | Senior Software Engineer">
-    <meta property="og:description" content="Senior .NET / Full-Stack Developer with 4+ years building enterprise applications, APIs, and automated workflows.">
+    <meta property="og:description" content="Senior .NET / Full-Stack Developer with 4+ years building enterprise applications, APIs and document workflows.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://iyappanc.netlify.app">
-    <meta property="og:image" content="https://iyappanc.netlify.app/assets/profile-preview.jpg">
-    
-    <!-- Favicon -->
+    <meta property="og:url" content="https://iyappan-c.github.io/">
+    <meta property="og:image" content="https://iyappan-c.github.io/assets/profile.png">
+
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-    
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    
-    <!-- Theme Color -->
+
     <meta name="theme-color" content="#2563eb">
+    <script>
+        // Apply saved theme before paint to avoid a flash
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.classList.add('js');
+        })();
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#home" class="logo">IYAPPAN<span>C</span></a>
-            
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-            
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li>
-                    <a href="assets/Profile.pdf" class="btn btn-download" download>
-                        <i class="fas fa-download"></i> Resume
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </nav>
+    <header class="nav" id="nav">
+        <div class="container nav-inner">
+            <a href="#home" class="logo" aria-label="Iyappan C, home">
+                <span class="logo-mark">IC</span>
+                <span class="logo-text">Iyappan C</span>
+            </a>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h5 class="greeting">Hello, I'm</h5>
-                    <h1 class="hero-title">IYAPPAN C</h1>
-                    <h2 class="hero-subtitle">Senior Software Engineer</h2>
-                    <p class="hero-description">
-                        .NET / Full-Stack Developer with 4+ years building scalable enterprise applications using ASP.NET Core, 
-                        Angular, SQL Server, and modern frontend technologies.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="assets/Profile.pdf" class="btn btn-primary" download>
-                            <i class="fas fa-download"></i> Download Resume
-                        </a>
-                        <a href="#contact" class="btn btn-secondary">
-                            <i class="fas fa-envelope"></i> Contact Me
-                        </a>
-                    </div>
-                    
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <span class="stat-number">4+</span>
-                            <span class="stat-label">Years Experience</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">7</span>
-                            <span class="stat-label">Projects Worked on</span>
-                        </div>
-                       <!-- <div class="stat">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Client Satisfaction</span>
-                        </div> -->
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/iyappan-c" target="_blank" class="social-link">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/iyappan-c" target="_blank" class="social-link">
-                            <i class="fab fa-github"></i>
-                        </a>
-                  
-                    </div>
-                </div>
-                
-                <div class="hero-image">
-                    <div class="profile-photo-container">
-                        <div class="profile-photo-wrapper">
-                            <img src="assets/profile.png" alt="IYAPPAN C - Senior Software Engineer" class="profile-photo">
-                            <div class="status-indicator">
-                                <span class="status-dot"></span>
-                                <span class="status-text">Employed at BNP Paribas</span>
-                            </div>
-                        </div>
-                        <div class="tech-icons">
-                            <div class="tech-icon">
-                                <i class="fab fa-microsoft"></i>
-                                <span>.NET Core</span>
-                            </div>
-                            <div class="tech-icon">
-                                <i class="fas fa-database"></i>
-                                <span>SQL Server</span>
-                            </div>
-                            <div class="tech-icon">
-                                <i class="fab fa-aws"></i>
-                                <span>AWS</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <nav class="nav-links" id="navLinks" aria-label="Main">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="assets/Profile.pdf" class="btn btn-primary btn-sm" download>
+                    <i class="fas fa-download"></i><span>Resume</span>
+                </a>
+                <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fas fa-bars"></i>
+                </button>
             </div>
         </div>
-    </section>
+    </header>
 
-    <!-- About Section -->
-    <section id="about" class="section about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="highlight">
-                        I'm a .NET / Full-Stack Developer with over 4 years of experience building web applications using ASP.NET Core, 
-                        MVC, C#, Angular, SQL Server, and Entity Framework Core.
+    <main id="main">
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="pulse"></span> Senior Software Engineer at BNP Paribas</p>
+                    <h1>I build reliable <span class="accent">.NET &amp; Angular</span> applications for enterprise banking.</h1>
+                    <p class="lead">
+                        Full-stack developer with 4+ years designing REST APIs, document workflows and data-heavy
+                        systems with ASP.NET Core, Angular, SQL Server and AWS.
                     </p>
-                    <p>
-                        I work across the full stack — from creating APIs to developing responsive front-end interfaces. 
-                        I enjoy solving real problems, learning new technologies, and building clean, maintainable code.
-                        I focus on writing scalable applications that follow good architecture and design principles.
-                    </p>
-                    
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Chennai, Tamil Nadu</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <p>B.Sc. Computer Science</p>
-                                <p class="detail-small">Bharathidasan University (2017-2020)</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h4>Employment</h4>
-                                <p>Employed at BNP Paribas</p>
-                                <p class="detail-small">Senior Software Engineer</p>
-                            </div>
-                        </div>
-                        <div class="detail-item">
-                            <i class="fas fa-code"></i>
-                            <div>
-                                <h4>Specialization</h4>
-                                <p>Backend Development</p>
-                                <p class="detail-small">APIs | Databases | Cloud</p>
-                            </div>
-                        </div>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get in touch</a>
+                        <a href="assets/Profile.pdf" class="btn btn-ghost" download><i class="fas fa-download"></i> Download resume</a>
                     </div>
-                    
-                    <div class="experience-highlights">
-                        <h3><i class="fas fa-trophy"></i> Key Achievements</h3>
-                        <ul>
-                            <li>Building document management features for BEACON, an enterprise application serving 8,000+ users at BNP Paribas</li>
-                            <li>Contributed to migrating transaction evidence documents from SharePoint to DocStore</li>
-                            <li>Automated reporting system reducing manual effort by 60%</li>
-                            <li>Optimized database queries improving performance by 40%</li>
-                            <li>Successfully migrated legacy .NET Framework to .NET Core</li>
-                            <li>Implemented CI/CD pipelines reducing deployment time by 70%</li>
+                    <div class="hero-social">
+                        <a href="https://www.linkedin.com/in/iyappan-c" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/iyappan-c" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:iyappan0.c@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="photo-frame">
+                        <img src="assets/profile.png" alt="Portrait of Iyappan C" width="400" height="400">
+                    </div>
+                    <div class="float-card float-a">
+                        <i class="fas fa-building-columns"></i>
+                        <div><strong>BNP Paribas</strong><span>Project BEACON</span></div>
+                    </div>
+                    <div class="float-card float-b">
+                        <i class="fas fa-users"></i>
+                        <div><strong>8,000+</strong><span>users served</span></div>
+                    </div>
+                    <div class="code-chip"><span>&lt;</span>.NET Core · Angular<span>/&gt;</span></div>
+                </div>
+            </div>
+
+            <div class="container">
+                <dl class="stats reveal">
+                    <div><dt>Years of experience</dt><dd>4+</dd></div>
+                    <div><dt>Companies</dt><dd>3</dd></div>
+                    <div><dt>Projects worked on</dt><dd>7</dd></div>
+                    <div><dt>Users on current app</dt><dd>8k+</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">01 — About</p>
+                    <h2>Backend-first, full-stack when it matters.</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p>
+                            I'm a .NET / Full-Stack Developer with over 4 years of experience building web applications using
+                            ASP.NET Core, MVC, C#, Angular, SQL Server and Entity Framework Core.
+                        </p>
+                        <p>
+                            I work across the stack, from designing APIs and optimising databases to building responsive
+                            Angular and React interfaces. I enjoy solving real problems, learning new technologies and writing
+                            clean, maintainable code that follows good architecture and design principles.
+                        </p>
+
+                        <ul class="facts">
+                            <li><i class="fas fa-location-dot"></i><div><span>Location</span>Chennai, Tamil Nadu</div></li>
+                            <li><i class="fas fa-briefcase"></i><div><span>Currently</span>Senior Software Engineer, BNP Paribas</div></li>
+                            <li><i class="fas fa-graduation-cap"></i><div><span>Education</span>B.Sc. Computer Science, Bharathidasan University</div></li>
+                            <li><i class="fas fa-code"></i><div><span>Focus</span>APIs · Databases · Cloud</div></li>
                         </ul>
                     </div>
-                </div>
-                
-                <div class="about-image">
-                    <div class="certifications">
-                        <h3><i class="fas fa-certificate"></i> Certifications</h3>
-                        <div class="cert-item">
-                            <div class="cert-icon">
-                                <i class="fab fa-microsoft"></i>
-                            </div>
-                            <div class="cert-details">
-                                <h4>Foundational C# with Microsoft</h4>
-                                <p class="cert-issuer">freeCodeCamp • Aug 2024</p>
-                                <a href="#" class="cert-link">View Certificate</a>
-                            </div>
+
+                    <aside class="about-side reveal">
+                        <div class="card">
+                            <h3><i class="fas fa-trophy"></i> Highlights</h3>
+                            <ul class="checklist">
+                                <li>Building document management features for BEACON, used by 8,000+ people at BNP Paribas</li>
+                                <li>Contributed to migrating transaction evidence documents from SharePoint to DocStore</li>
+                                <li>Automated reporting with .NET, reducing manual effort by 60%</li>
+                                <li>Moved legacy ASP.NET MVC modules to React and .NET Framework components to .NET Core</li>
+                            </ul>
                         </div>
-                        <div class="cert-item">
-                            <div class="cert-icon">
-                                <i class="fab fa-aws"></i>
-                            </div>
-                            <div class="cert-details">
-                                <h4>AWS Cloud Practitioner Essentials</h4>
-                                <p class="cert-issuer">Amazon Web Services • 2025</p>
-                                <a href="#" class="cert-link">View Certificate</a>
-                            </div>
+                        <div class="card">
+                            <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                            <ul class="certs">
+                                <li><i class="fab fa-microsoft"></i><div><strong>Foundational C# with Microsoft</strong><span>freeCodeCamp · Aug 2024</span></div></li>
+                                <li><i class="fab fa-aws"></i><div><strong>AWS Cloud Practitioner Essentials</strong><span>Amazon Web Services · 2025</span></div></li>
+                            </ul>
                         </div>
-                        
-                    </div>
-                    
-                    <div class="interests">
-                        <h3><i class="fas fa-heart"></i> Interests</h3>
-                        <div class="interest-tags">
-                            <span class="interest-tag">Open Source</span>
-                            <span class="interest-tag">System Design</span>
-		            <span class="interest-tag">Gen AI</span>
-                            <span class="interest-tag">Cloud Architecture</span>
-                            <span class="interest-tag">Performance Optimization</span>
-                            <span class="interest-tag">CI/CD</span>
-                            <span class="interest-tag">Tech Blogs</span>
-                        </div>
-                    </div>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section skills">
-        <div class="container">
-            <h2 class="section-title">Technical Expertise</h2>
-            <p class="section-subtitle">Backend-focused skills with full-stack capabilities</p>
-            
-            <div class="skills-grid">
-                
-                <!-- Backend Development -->
-                <div class="skill-category">
-                    <div class="skill-category-header">
-                        <h3><i class="fas fa-server"></i> Backend Development</h3>
-                        <span class="skill-level">Expert</span>
-                    </div>
-                    <div class="skill-list">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">C# & .NET Core</span>
-                                <span class="skill-percent">95%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">ASP.NET Core Web API</span>
-                                <span class="skill-percent">92%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 92%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">RESTful APIs</span>
-                                <span class="skill-percent">90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Entity Framework Core</span>
-                                <span class="skill-percent">88%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Microservices</span>
-                                <span class="skill-percent">78%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 78%"></div>
-                            </div>
-                        </div>
-                    </div>
+        <!-- Experience -->
+        <section id="experience" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">02 — Experience</p>
+                    <h2>Where I've worked.</h2>
                 </div>
 
-                <!-- Database & Cloud -->
-                <div class="skill-category">
-                    <div class="skill-category-header">
-                        <h3><i class="fas fa-database"></i> Database & Cloud</h3>
-                        <span class="skill-level">Advanced</span>
-                    </div>
-                    <div class="skill-list">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">SQL Server</span>
-                                <span class="skill-percent">90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
+                <ol class="timeline">
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="job-date">Feb 2026 — Present</span>
+                            <span class="job-place">Chennai</span>
+                            <span class="badge badge-live">Current</span>
                         </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">AWS Services</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Azure DevOps</span>
-                                <span class="skill-percent">74%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 74%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Redis Caching</span>
-                                <span class="skill-percent">78%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 78%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Docker (Learning)</span>
-                                <span class="skill-percent">45%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 45%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Frontend & Tools -->
-                <div class="skill-category">
-                    <div class="skill-category-header">
-                        <h3><i class="fas fa-code"></i> Frontend & Tools</h3>
-                        <span class="skill-level">Intermediate</span>
-                    </div>
-                    <div class="skill-list">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Angular</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">React.js</span>
-                                <span class="skill-percent">70%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 70%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">JavaScript/TypeScript</span>
-                                <span class="skill-percent">85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">HTML5/CSS3</span>
-                                <span class="skill-percent">88%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Git & GitHub</span>
-                                <span class="skill-percent">90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Jenkins</span>
-                                <span class="skill-percent">80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">SonarQube</span>
-                                <span class="skill-percent">75%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 75%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">WCF</span>
-                                <span class="skill-percent">70%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 70%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Visual Studio</span>
-                                <span class="skill-percent">95%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-            
-            <div class="skills-summary">
-                <div class="summary-item">
-                    <i class="fas fa-layer-group"></i>
-                    <h4>Full-Stack</h4>
-                    <p>Backend expertise with frontend capabilities</p>
-                </div>
-                <div class="summary-item">
-                    <i class="fas fa-bolt"></i>
-                    <h4>Performance</h4>
-                    <p>Optimized database queries & APIs</p>
-                </div>
-                <div class="summary-item">
-                    <i class="fas fa-cloud"></i>
-                    <h4>Cloud</h4>
-                    <p>AWS & Azure DevOps experience</p>
-                </div>
-                <div class="summary-item">
-                    <i class="fas fa-cogs"></i>
-                    <h4>Automation</h4>
-                    <p>CI/CD & workflow automation</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section experience">
-        <div class="container">
-            <h2 class="section-title">Professional Journey</h2>
-            <p class="section-subtitle">4+ years of enterprise software development experience</p>
-            
-            <div class="experience-timeline">
-                
-                <!-- Current Job -->
-                <div class="timeline-item">
-                    <div class="timeline-marker">
-                        <div class="marker-dot"></div>
-                        <div class="marker-line"></div>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Senior Software Engineer</h3>
-                            <span class="company">BNP Paribas</span>
-                            <span class="duration">Feb 2026 – Present • Chennai</span>
-                        </div>
-                        <div class="timeline-body">
-                            <p class="project-context">
-                                <strong>Project:</strong> BEACON – enterprise document management application serving 8,000+ users
-                            </p>
+                        <div class="job-card">
+                            <h3>Senior Software Engineer <span class="at">@ BNP Paribas</span></h3>
+                            <p class="job-project"><strong>Project:</strong> BEACON — enterprise document management application serving 8,000+ users</p>
                             <ul>
-                                <li>Developing and enhancing enterprise applications using .NET Core, Angular, and SQL Server, delivering new features and resolving defects</li>
-                                <li>Designed and developed decoupled REST APIs for document management, reporting, and other application functions</li>
+                                <li>Developing and enhancing enterprise applications using .NET Core, Angular and SQL Server, delivering new features and resolving defects</li>
+                                <li>Designed and developed decoupled REST APIs for document management, reporting and other application functions</li>
                                 <li>Integrated external APIs to extend functionality and enable seamless data exchange</li>
-                                <li>Built Angular UI components to monitor, manage, and track user-uploaded transaction evidence documents</li>
+                                <li>Built Angular UI components to monitor, manage and track user-uploaded transaction evidence documents</li>
                                 <li>Worked on large-volume document upload and processing workflows</li>
                                 <li>Contributed to migrating transaction evidence documents from SharePoint to DocStore</li>
                                 <li>Wrote and executed test cases, and supported deployments and releases across the SDLC</li>
                                 <li>Supported teammates with AI-related queries and presented AI use cases and BEACON capabilities at an internal showcase</li>
                             </ul>
-                            <div class="timeline-footer">
-                                <p class="timeline-note">Contract role via Teamware Solutions</p>
+                            <div class="tags">
+                                <span>.NET Core</span><span>Angular</span><span>SQL Server</span><span>REST APIs</span><span>SharePoint</span><span>DocStore</span><span>Jira</span>
                             </div>
-                            <div class="tech-used">
-                                <span>.NET Core</span>
-                                <span>Angular</span>
-                                <span>SQL Server</span>
-                                <span>REST APIs</span>
-                                <span>SharePoint</span>
-                                <span>DocStore</span>
-                                <span>Jira</span>
-                            </div>
+                            <p class="job-note">Contract role via Teamware Solutions</p>
                         </div>
-                    </div>
-                </div>
+                    </li>
 
-                <!-- Previous Job -->
-                <div class="timeline-item">
-                    <div class="timeline-marker">
-                        <div class="marker-dot"></div>
-                        <div class="marker-line"></div>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Software Engineer</h3>
-                            <span class="company">HCLTech</span>
-                            <span class="duration">Nov 2024 – Jan 2026 • 1 yr 3 mos •  Chennai</span>
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="job-date">Nov 2024 — Jan 2026</span>
+                            <span class="job-place">Chennai · 1 yr 3 mos</span>
                         </div>
-                        <div class="timeline-body">
-                            <p class="project-context">
-                                <strong>Project:</strong> IPF Financial Services (UK-based consumer lending organization)
-                            </p>
+                        <div class="job-card">
+                            <h3>Software Engineer <span class="at">@ HCLTech</span></h3>
+                            <p class="job-project"><strong>Client:</strong> IPF Financial Services, a UK-based consumer lending organisation</p>
                             <ul>
-                                <li>Built .NET automation tool reducing manual reporting effort by 60%+</li>
-                                <li>Developed backend features using ASP.NET Core, SQL Server, and AWS services</li>
-                                <li>Optimized SQL queries and stored procedures improving system performance by 40%</li>
+                                <li>Built a .NET automation tool reducing manual reporting effort by 60%+</li>
+                                <li>Developed backend features using ASP.NET Core, SQL Server and AWS services</li>
+                                <li>Optimised SQL queries and stored procedures, improving system performance by 40%</li>
                                 <li>Managed applications on AWS (EC2, RDS, S3, CloudWatch, Lambda)</li>
-                                <li>Implemented CI/CD pipelines using Azure DevOps reducing deployment time by 70%</li>
-                                <li>Assisted in migrating legacy MVC modules to React frontend</li>
+                                <li>Implemented CI/CD pipelines using Azure DevOps, reducing deployment time by 70%</li>
+                                <li>Assisted in migrating legacy MVC modules to a React frontend</li>
                                 <li>Participated in code reviews and implemented best practices</li>
                             </ul>
-                            <div class="tech-used">
-                                <span>ASP.NET Core</span>
-                                <span>SQL Server</span>
-                                <span>AWS</span>
-                                <span>React</span>
-                                <span>Azure DevOps</span>
-                                <span>Entity Framework</span>
+                            <div class="tags">
+                                <span>ASP.NET Core</span><span>SQL Server</span><span>AWS</span><span>React</span><span>Azure DevOps</span><span>Entity Framework</span>
                             </div>
                         </div>
-                    </div>
-                </div>
+                    </li>
 
-                <!-- Previous Job -->
-                <div class="timeline-item">
-                    <div class="timeline-marker">
-                        <div class="marker-dot"></div>
-                        <div class="marker-line"></div>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Software Associate</h3>
-                            <span class="company">Infoplus Technologies Pvt Ltd</span>
-                            <span class="duration">Aug 2022 – Nov 2024 • 2 yrs 4 mos • Chennai</span>
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="job-date">Aug 2022 — Nov 2024</span>
+                            <span class="job-place">Chennai · 2 yrs 4 mos</span>
                         </div>
-                        <div class="timeline-body">
+                        <div class="job-card">
+                            <h3>Software Associate <span class="at">@ Infoplus Technologies</span></h3>
                             <ul>
-                                <li>Developed backend modules using ASP.NET MVC, .NET Core, and Entity Framework</li>
-                                <li>Migrated legacy components from .NET Framework to .NET Core improving performance</li>
-                                <li>Built document upload module with validations and secure file handling</li>
-                                <li>Optimized SQL queries and stored procedures for better database performance</li>
-                                <li>Automated Excel-based reports with dynamic data binding saving  hours weekly</li>
-                                <li>Refactored legacy code and improved UI/UX for better user experience</li>
-                                <li>Implemented role-based authentication and authorization</li>
-                                                          </ul>
-                            <div class="tech-used">
-                                <span>ASP.NET MVC</span>
-                                <span>.NET Core</span>
-                                <span>SQL Server</span>
-                                <span>Entity Framework</span>
-                                <span>Bootstrap</span>
-                                <span>jQuery</span>
+                                <li>Developed backend modules using ASP.NET MVC, .NET Core and Entity Framework</li>
+                                <li>Migrated legacy components from .NET Framework to .NET Core, improving performance</li>
+                                <li>Built a document upload module with validations and secure file handling</li>
+                                <li>Optimised SQL queries and stored procedures for better database performance</li>
+                                <li>Automated Excel-based reports with dynamic data binding, saving hours every week</li>
+                                <li>Refactored legacy code and improved UI/UX</li>
+                                <li>Implemented role-based authentication and authorisation</li>
+                            </ul>
+                            <div class="tags">
+                                <span>ASP.NET MVC</span><span>.NET Core</span><span>SQL Server</span><span>Entity Framework</span><span>Bootstrap</span><span>jQuery</span>
                             </div>
                         </div>
-                    </div>
-                </div>
+                    </li>
 
-                <!-- Education -->
-                <div class="timeline-item">
-                    <div class="timeline-marker">
-                        <div class="marker-dot"></div>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Bachelor of Science</h3>
-                            <span class="company">Computer Science</span>
-                            <span class="duration">2017 – 2020 • Bharathidasan University</span>
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="job-date">2017 — 2020</span>
+                            <span class="job-place">Trichy</span>
                         </div>
-                        <div class="timeline-body">
-                            <p>Graduated with focus on software engineering principles, database management, and web technologies.</p>
-                            <div class="education-highlights">
-                                <div class="highlight-item">
-                                    <i class="fas fa-code"></i>
-                                    <span>Software Engineering</span>
-                                </div>
-                                <div class="highlight-item">
-                                    <i class="fas fa-database"></i>
-                                    <span>Database Systems</span>
-                                </div>
-                                <div class="highlight-item">
-                                    <i class="fas fa-globe"></i>
-                                    <span>Web Technologies</span>
-                                </div>
-                            </div>
+                        <div class="job-card job-card-edu">
+                            <h3>B.Sc. Computer Science <span class="at">@ Bharathidasan University</span></h3>
+                            <p>Focused on software engineering principles, database systems and web technologies.</p>
                         </div>
-                    </div>
-                </div>
-
+                    </li>
+                </ol>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">Enterprise applications and internal tools developed</p>
-            
-            <div class="projects-grid">
-                
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-badge">
-                            <span class="badge-text">Banking</span>
-                        </div>
-                        <h3>BEACON - Document Management Platform</h3>
-                        <span class="company">BNP Paribas</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-description">
-                            Enterprise banking application serving 8,000+ users for uploading, managing, and tracking transaction evidence documents.
-                        </p>
-                        <ul class="project-features">
-                            <li><i class="fas fa-check-circle"></i> Designed and developed decoupled REST APIs for document management and reporting</li>
-                            <li><i class="fas fa-check-circle"></i> Built Angular UI components to monitor, manage, and track uploaded documents</li>
-                            <li><i class="fas fa-check-circle"></i> Developed large-volume document upload and processing workflows</li>
-                            <li><i class="fas fa-check-circle"></i> Integrated external APIs for seamless data exchange</li>
-                            <li><i class="fas fa-check-circle"></i> Contributed to migrating transaction evidence documents from SharePoint to DocStore</li>
-                        </ul>
-                        <div class="project-impact">
-                            <div class="impact-item">
-                                <i class="fas fa-users"></i>
-                                <span>8,000+ users</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-file-upload"></i>
-                                <span>High-volume uploads</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-exchange-alt"></i>
-                                <span>SharePoint → DocStore</span>
-                            </div>
-                        </div>
-                        <div class="tech-tags">
-                            <span>.NET Core</span>
-                            <span>Angular</span>
-                            <span>REST APIs</span>
-                            <span>SQL Server</span>
-                            <span>SharePoint</span>
-                            <span>DocStore</span>
-                        </div>
-                    </div>
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">03 — Projects</p>
+                    <h2>Selected work.</h2>
+                    <p class="section-sub">Enterprise applications and internal tools I've built and maintained.</p>
                 </div>
 
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-badge">
-                            <span class="badge-text">Enterprise</span>
+                <article class="project project-featured reveal">
+                    <div class="project-info">
+                        <div class="project-top">
+                            <span class="badge">Banking · BNP Paribas</span>
+                            <span class="badge badge-live">Live project</span>
                         </div>
+                        <h3>BEACON — Document Management Platform</h3>
+                        <p>Enterprise banking application used by 8,000+ people to upload, manage and track transaction evidence documents.</p>
+                        <ul class="checklist">
+                            <li>Decoupled REST APIs for document management and reporting</li>
+                            <li>Angular UI components to monitor, manage and track uploaded documents</li>
+                            <li>Large-volume document upload and processing workflows</li>
+                            <li>External API integrations for seamless data exchange</li>
+                            <li>Migration of transaction evidence documents from SharePoint to DocStore</li>
+                        </ul>
+                        <div class="tags">
+                            <span>.NET Core</span><span>Angular</span><span>REST APIs</span><span>SQL Server</span><span>SharePoint</span><span>DocStore</span>
+                        </div>
+                    </div>
+                    <div class="project-metrics">
+                        <div><strong>8,000+</strong><span>users</span></div>
+                        <div><strong><i class="fas fa-file-arrow-up"></i></strong><span>high-volume uploads</span></div>
+                        <div><strong><i class="fas fa-right-left"></i></strong><span>SharePoint → DocStore</span></div>
+                    </div>
+                </article>
+
+                <div class="project-grid">
+                    <article class="project reveal">
+                        <div class="project-top"><span class="badge">Financial services · HCLTech</span></div>
                         <h3>IPF Financial Services Platform</h3>
-                        <span class="company">HCLTech</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-description">
-                            Enterprise financial applications for UK-based consumer lending organization handling millions of transactions.
-                        </p>
-                        <ul class="project-features">
-                            <li><i class="fas fa-check-circle"></i> Automated recurring reports using .NET and C#, reducing manual effort by 60%</li>
-                            <li><i class="fas fa-check-circle"></i> Contributed to the maintenance of enterprise financial applications for IPF, a UK-based global consumer 
-lending organization.</li>
-                            <li><i class="fas fa-check-circle"></i> Migrated MVC components to React with improved UI/UX</li>
-                            <li><i class="fas fa-check-circle"></i> Implemented AWS cloud services for scalable deployment</li>
-                            <li><i class="fas fa-check-circle"></i> Developed RESTful APIs for third-party integrations</li>
+                        <p>Enterprise financial applications for a UK-based consumer lending organisation.</p>
+                        <ul class="checklist">
+                            <li>Automated recurring reports with .NET and C#, cutting manual effort by 60%</li>
+                            <li>Migrated MVC components to React with improved UI/UX</li>
+                            <li>Supported AWS-hosted systems for availability and performance</li>
+                            <li>Developed REST APIs for third-party integrations</li>
                         </ul>
-                        <div class="project-impact">
-                            <div class="impact-item">
-                                <i class="fas fa-chart-line"></i>
-                                <span>40% faster queries</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-clock"></i>
-                                <span>60% time saved</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-users"></i>
-                                <span>1000+ daily users</span>
-                            </div>
-                        </div>
-                        <div class="tech-tags">
-                            <span>ASP.NET Core</span>
-                            <span>SQL Server</span>
-                            <span>AWS</span>
-                            <span>React</span>
-                            <span>Entity Framework</span>
-                            <span>Azure DevOps</span>
-                        </div>
-                    </div>
-                </div>
+                        <div class="tags"><span>ASP.NET Core</span><span>React</span><span>AWS</span><span>Azure DevOps</span></div>
+                    </article>
 
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-badge">
-                            <span class="badge-text">Recruitment</span>
-                        </div>
-                        <h3>IRIMS - Recruitment Management</h3>
-                        <span class="company">Infoplus Technologies</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-description">
-                            Comprehensive Recruitment Information Management System for streamlining hiring processes.
-                        </p>
-                        <ul class="project-features">
-                            <li><i class="fas fa-check-circle"></i> Developed document upload module with file validations and secure storage</li>
-                            <li><i class="fas fa-check-circle"></i> Optimized database schema for efficient candidate data management</li>
-                            <li><i class="fas fa-check-circle"></i> Integrated email automation for interview notifications and status updates</li>
-                            <li><i class="fas fa-check-circle"></i> Implemented role-based access control for HR teams</li>
-                            <li><i class="fas fa-check-circle"></i> Created reporting dashboard for recruitment analytics</li>
+                    <article class="project reveal">
+                        <div class="project-top"><span class="badge">Recruitment · Infoplus</span></div>
+                        <h3>IRIMS — Recruitment Management</h3>
+                        <p>Recruitment information system covering everything from requirement posting to contract creation.</p>
+                        <ul class="checklist">
+                            <li>Document upload module with file validation and secure storage</li>
+                            <li>Optimised database schema for candidate data</li>
+                            <li>Email automation for interview notifications and status updates</li>
+                            <li>Role-based access control for HR teams</li>
                         </ul>
-                        <div class="project-impact">
-                            <div class="impact-item">
-                                <i class="fas fa-file-alt"></i>
-                                <span>Automated document handling</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-bell"></i>
-                                <span>Real-time notifications</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-chart-bar"></i>
-                                <span>Recruitment analytics</span>
-                            </div>
-                        </div>
-                        <div class="tech-tags">
-                            <span>ASP.NET MVC</span>
-                            <span>SQL Server</span>
-                            <span>Entity Framework</span>
-                            <span>Bootstrap</span>
-                            <span>jQuery</span>
-                            <span>SendGrid</span>
-                        </div>
-                    </div>
-                </div>
+                        <div class="tags"><span>ASP.NET MVC</span><span>SQL Server</span><span>Entity Framework</span><span>jQuery</span></div>
+                    </article>
 
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="project-badge">
-                            <span class="badge-text">HR Management</span>
-                        </div>
-                        <h3>Task & Leave Management System</h3>
-                        <span class="company">Infoplus Technologies</span>
-                    </div>
-                    <div class="project-body">
-                        <p class="project-description">
-                            Internal HR system for task tracking, leave management, and employee data management.
-                        </p>
-                        <ul class="project-features">
-                            <li><i class="fas fa-check-circle"></i> Implemented task editing and redesigned leave application forms</li>
-                            <li><i class="fas fa-check-circle"></i> Added interactive dashboards for employee data visualization</li>
-                            <li><i class="fas fa-check-circle"></i> Integrated Excel-based biometric attendance reports</li>
-                            <li><i class="fas fa-check-circle"></i> Automated leave approval workflows</li>
-                            <li><i class="fas fa-check-circle"></i> Developed performance tracking modules</li>
+                    <article class="project reveal">
+                        <div class="project-top"><span class="badge">Consultant management · Infoplus</span></div>
+                        <h3>PMS — Post-Recruitment Management</h3>
+                        <p>Manages consultants after hiring: timesheets, invoicing and payments.</p>
+                        <ul class="checklist">
+                            <li>Client-specific dynamic reporting pages with filters</li>
+                            <li>Excel and email reports using ClosedXML and SMTP</li>
+                            <li>Requirement and closure tracking for business managers</li>
+                            <li>Migrated older .NET pages for performance and maintainability</li>
                         </ul>
-                        <div class="project-impact">
-                            <div class="impact-item">
-                                <i class="fas fa-tasks"></i>
-                                <span>Task automation</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-calendar-check"></i>
-                                <span>Leave workflow</span>
-                            </div>
-                            <div class="impact-item">
-                                <i class="fas fa-chart-pie"></i>
-                                <span>HR dashboards</span>
-                            </div>
+                        <div class="tags"><span>ASP.NET MVC</span><span>SQL Server</span><span>ClosedXML</span><span>SMTP</span></div>
+                    </article>
+
+                    <article class="project reveal">
+                        <div class="project-top"><span class="badge">HR · Infoplus</span></div>
+                        <h3>Task &amp; Leave Management System</h3>
+                        <p>Internal system for task tracking, leave management and employee data.</p>
+                        <ul class="checklist">
+                            <li>Task editing and a redesigned leave application form</li>
+                            <li>Dashboards for birthdays, anniversaries and working hours</li>
+                            <li>Excel-based biometric attendance reports</li>
+                            <li>Responsive UI redesign with Bootstrap</li>
+                        </ul>
+                        <div class="tags"><span>.NET</span><span>WCF</span><span>SQL Server</span><span>Bootstrap</span></div>
+                    </article>
+                </div>
+
+                <p class="more reveal">
+                    More code on GitHub
+                    <a href="https://github.com/iyappan-c" target="_blank" rel="noopener">github.com/iyappan-c <i class="fas fa-arrow-right"></i></a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="kicker">04 — Skills</p>
+                    <h2>My toolkit.</h2>
+                </div>
+
+                <div class="skill-grid">
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <div class="tags">
+                            <span>C#</span><span>.NET Core</span><span>ASP.NET Core Web API</span><span>ASP.NET MVC</span>
+                            <span>Entity Framework Core</span><span>LINQ</span><span>ADO.NET</span><span>WCF</span><span>REST APIs</span><span>Microservices</span>
                         </div>
-                        <div class="tech-tags">
-                            <span>.NET Core</span>
-                            <span>SQL Server</span>
-                            <span>Bootstrap</span>
-                            <span>jQuery</span>
-                            <span>Chart.js</span>
-                            <span>Excel Automation</span>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-display"></i> Frontend</h3>
+                        <div class="tags">
+                            <span>Angular</span><span>React.js</span><span>TypeScript</span><span>JavaScript</span>
+                            <span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>jQuery</span>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-database"></i> Data</h3>
+                        <div class="tags">
+                            <span>SQL Server</span><span>Stored Procedures</span><span>Query Optimisation</span><span>Redis Caching</span>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-cloud"></i> Cloud &amp; DevOps</h3>
+                        <div class="tags">
+                            <span>AWS</span><span>EC2 · RDS · S3</span><span>Lambda</span><span>CloudWatch</span>
+                            <span>Azure DevOps</span><span>CI/CD</span><span>Jenkins</span><span>SonarQube</span><span>Docker (learning)</span>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-folder-open"></i> Documents &amp; integration</h3>
+                        <div class="tags">
+                            <span>SharePoint</span><span>DocStore</span><span>External API integration</span><span>SMTP automation</span><span>File processing</span>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-screwdriver-wrench"></i> Tools &amp; practices</h3>
+                        <div class="tags">
+                            <span>Git &amp; GitHub</span><span>Jira</span><span>Postman</span><span>Swagger</span><span>Visual Studio</span>
+                            <span>Agile / Scrum</span><span>Unit Testing</span><span>JWT Auth</span><span>Design Patterns</span>
                         </div>
                     </div>
                 </div>
 
+                <div class="interests reveal">
+                    <span class="interests-label">Interested in</span>
+                    <span>System Design</span><span>Gen AI</span><span>Cloud Architecture</span><span>Performance Optimisation</span><span>CI/CD</span><span>Open Source</span>
+                </div>
             </div>
-            
-            <div class="projects-cta">
-                <p>Interested in seeing more projects or code samples?</p>
-                <a href="https://github.com/iyappan-c" target="_blank" class="btn btn-secondary">
-                    <i class="fab fa-github"></i> View GitHub Profile
-                </a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
-        <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="section-subtitle">Let's connect and collaborate</p>
-            
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Get In Touch</h3>
-                    <p>Feel free to reach out for collaborations, networking, or any questions about my work.</p>
-                    
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Email</h4>
-                                <a href="mailto:iyappan0.C@gmail.com">iyappan0.c@gmail.com</a>
-                                <p class="contact-sub">Response within 24 hours</p>
-                            </div>
-                        </div>
-                      <!--   <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Phone</h4>
-                                <a href="tel:+918098776961">+91 80987 76961</a>
-                                <p class="contact-sub">Available on WhatsApp</p>
-                            </div>
-                        </div> -->
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Location</h4>
-                                <p>Perungudi, Chennai</p>
-                                <p class="contact-sub">Tamil Nadu, India</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-download"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h4>Resume</h4>
-                                <a href="assets/Profile.pdf" download>Download PDF</a>
-                                <p class="contact-sub">Updated November 2026</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-social">
-                        <h4>Connect on Social</h4>
-                        <div class="social-icons">
-                            <a href="https://www.linkedin.com/in/iyappan-c" target="_blank" class="social-btn linkedin">
-                                <i class="fab fa-linkedin"></i>
-                                <span>LinkedIn</span>
-                            </a>
-                            <a href="https://github.com/iyappan-c" target="_blank" class="social-btn github">
-                                <i class="fab fa-github"></i>
-                                <span>GitHub</span>
-                            </a>
-                      
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="contact-form-wrapper">
-                    <div class="contact-form">
-                        <h3>Send Message</h3>
-                        <form id="contactForm" action="https://formsubmit.co/iyappan0.c@gmail.com" method="POST">
-                            <input type="hidden" name="_subject" value="New Contact Message - Iyappan Portfolio">
-                            <input type="hidden" name="_captcha" value="false">
-                            <input type="hidden" name="_template" value="table">
-                            <input type="hidden" name="_next" value="https://iyappanc.netlify.app/thank-you.html">
-                            
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="name">Full Name *</label>
-                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="email">Email Address *</label>
-                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
-                                </div>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="subject">Subject *</label>
-                                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="company">Company / Organization</label>
-                                <input type="text" id="company" name="company" placeholder="Your company name">
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="message">Message *</label>
-                                <textarea id="message" name="message" placeholder="Tell me about your project or opportunity..." rows="6" required></textarea>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label class="checkbox-label">
-                                    <input type="checkbox" name="subscribe" checked>
-                                    <span>Subscribe to occasional updates about my work</span>
-                                </label>
-                            </div>
-                            
-                            <button type="submit" class="btn btn-primary btn-submit">
-                                <i class="fas fa-paper-plane"></i> Send Message
-                            </button>
-                        </form>
-                    </div>
-                    
-                    <div class="form-success" id="formSuccess" style="display: none;">
-                        <i class="fas fa-check-circle"></i>
-                        <h3>Message Sent!</h3>
-                        <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="contact-availability">
-                <div class="availability-card">
-                    <i class="fas fa-building"></i>
-                    <div>
-                        <h4>Current Employment</h4>
-                        <p>Employed at BNP Paribas</p>
-                        <p class="availability-note">Senior Software Engineer</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container contact-grid">
+                <div class="contact-copy reveal">
+                    <p class="kicker">05 — Contact</p>
+                    <h2>Let's build something together.</h2>
+                    <p class="lead">Open to conversations about engineering roles, collaborations and interesting .NET or Angular problems. I usually reply within 24 hours.</p>
 
-    <!-- Footer -->
+                    <ul class="contact-list">
+                        <li><i class="fas fa-envelope"></i><div><span>Email</span><a href="mailto:iyappan0.c@gmail.com">iyappan0.c@gmail.com</a></div></li>
+                        <li><i class="fab fa-linkedin-in"></i><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/iyappan-c" target="_blank" rel="noopener">linkedin.com/in/iyappan-c</a></div></li>
+                        <li><i class="fab fa-github"></i><div><span>GitHub</span><a href="https://github.com/iyappan-c" target="_blank" rel="noopener">github.com/iyappan-c</a></div></li>
+                        <li><i class="fas fa-location-dot"></i><div><span>Location</span>Perungudi, Chennai, India</div></li>
+                    </ul>
+                </div>
+
+                <form class="contact-form card reveal" id="contactForm" action="https://formsubmit.co/iyappan0.c@gmail.com" method="POST" novalidate>
+                    <input type="hidden" name="_subject" value="New Contact Message - Iyappan Portfolio">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <div class="form-row">
+                        <label>Name<input type="text" name="name" placeholder="Your name" required autocomplete="name"></label>
+                        <label>Email<input type="email" name="email" placeholder="you@company.com" required autocomplete="email"></label>
+                    </div>
+                    <label><span>Company <span class="opt">(optional)</span></span><input type="text" name="company" placeholder="Where you work" autocomplete="organization"></label>
+                    <label>Subject<input type="text" name="subject" placeholder="What's this about?" required></label>
+                    <label>Message<textarea name="message" rows="5" placeholder="Tell me about the role or project…" required></textarea></label>
+
+                    <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-paper-plane"></i> <span>Send message</span></button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-info">
-                    <h3>IYAPPAN C</h3>
-                    <p class="footer-tagline">Senior Software Engineer & Full-Stack Developer</p>
-                    <p class="footer-mission">Building scalable enterprise solutions with clean code and modern architecture.</p>
-                    <div class="footer-contact">
-                        <a href="mailto:iyappan0.c@gmail.com"><i class="fas fa-envelope"></i> iyappan0.c@gmail.com</a>
-                       <!--  <a href="tel:+918098776961"><i class="fas fa-phone"></i> +91 80987 76961</a> -->
-                    </div>
-                </div>
-                
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <div class="link-columns">
-                        <div class="link-column">
-                            <a href="#home">Home</a>
-                            <a href="#about">About</a>
-                            <a href="#skills">Skills</a>
-                        </div>
-                        <div class="link-column">
-                            <a href="#experience">Experience</a>
-                            <a href="#projects">Projects</a>
-                            <a href="#contact">Contact</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="footer-cta">
-                    <h4>Download Resume</h4>
-                    <a href="assets/Profile.pdf" class="btn btn-primary" download>
-                        <i class="fas fa-download"></i> Download PDF
-                    </a>
-                    <p class="resume-note">Updated: November 2026</p>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <div class="copyright">
-                    <p>&copy; 2026 IYAPPAN C. All rights reserved.</p>
-                    <p>Built with <i class="fas fa-heart"></i> and modern web technologies</p>
-                </div>
-                
-                <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/iyappan-c" target="_blank" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/iyappan-c" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    
-                    <a href="mailto:iyappan0.c@gmail.com" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Iyappan C · Senior Software Engineer</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/iyappan-c" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/iyappan-c" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:iyappan0.c@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="assets/Profile.pdf" download aria-label="Download resume"><i class="fas fa-file-arrow-down"></i></a>
             </div>
         </div>
     </footer>
 
-    <!-- Back to Top -->
-    <button id="backToTop" class="back-to-top" aria-label="Back to top">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
-    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
